@@ -4,7 +4,9 @@
 
 [**免费下载 Lite 0.2.0（Apple 芯片 Mac）**](https://github.com/dongxingwangna/codex-ball-lite/releases/download/v0.2.0/Codex-Ball-Lite-0.2.0-arm64.zip) · [反馈问题](https://github.com/dongxingwangna/codex-ball-lite/issues)
 
-![桌面悬浮球，账号数值已遮挡](https://github.com/dongxingwangna/codex-ball-lite/releases/download/v0.2.0/ball.png)
+悬浮球和 Lite 详情页（示例数据）
+
+<img src="ball.png" width="180" alt="悬浮球显示 5 小时额度剩余 72%"> <img src="lite-panel.png" width="360" alt="Lite 详情页展示两种额度和重置时间">
 
 ## 第一次使用
 
@@ -24,6 +26,6 @@ Lite 通过本机 Codex 程序读取额度，登录和联网由 Codex 处理。�
 
 需要看最近 7、14 或 30 天的 Token 用量趋势、调节外观和同步间隔，或锁定悬浮球让鼠标点击穿透，可以选 [完整版（面包多，39 元一次性购买）](https://mbd.pub/o/bread/YZaXk5lrZA==)。使用完整版前请先退出 Lite。
 
-下图为完整版的用量面板，个人数据已遮挡。
+下图为完整版的用量面板（示例数据）。
 
-![完整版的用量历史和重置卡面板](https://github.com/dongxingwangna/codex-ball-lite/releases/download/v0.2.0/full-panel.png)
+<img src="full-panel.png" width="380" alt="完整版的七日 Token 用量趋势和额度重置卡">
