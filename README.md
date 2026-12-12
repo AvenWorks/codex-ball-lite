@@ -1,8 +1,10 @@
 # Codex Ball Lite
 
+Made by Aven
+
 在 Mac 桌面看一眼 Codex 还剩多少额度。单击悬浮球查看重置时间，拖动就能换位置。
 
-[**免费下载 Lite 0.2.0（Apple 芯片 Mac）**](https://github.com/dongxingwangna/codex-ball-lite/releases/download/v0.2.0/Codex-Ball-Lite-0.2.0-arm64.zip) · [反馈问题](https://github.com/dongxingwangna/codex-ball-lite/issues)
+[**免费下载 Lite 0.2.0（Apple 芯片 Mac）**](https://github.com/AvenWorks/codex-ball-lite/releases/download/v0.2.0/Codex-Ball-Lite-0.2.0-arm64.zip) · [反馈问题](https://github.com/AvenWorks/codex-ball-lite/issues)
 
 悬浮球和 Lite 详情页（示例数据）
 
